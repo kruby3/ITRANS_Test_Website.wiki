@@ -1,5 +1,6 @@
 Welcome to the ITRANS_Test_Website wiki!
 # About the Report Tools Web Application
+This web application allows clients to filter 
 
 # How to access the Reporting Tools Website 
 The website can be viewed [here](https://kruby3.github.io/ITRANS_Test_Website/)
