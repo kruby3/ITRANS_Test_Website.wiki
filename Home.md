@@ -4,6 +4,5 @@ Welcome to the ITRANS_Test_Website wiki!
 # How to access the Reporting Tools Website 
 The website can be viewed [here](https://kruby3.github.io/ITRANS_Test_Website/)
 
-# How to create a new Tableau Account 
-
-
+# How to create a new Tableau Online Account 
+To create a new Tableau Online account go [here ](https://www.tableau.com/products/cloud-bi?openExternal=true#online-reg-form)
