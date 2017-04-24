@@ -6,3 +6,6 @@ The website can be viewed [here](https://kruby3.github.io/ITRANS_Test_Website/)
 
 # How to create a new Tableau Online Account 
 To create a new Tableau Online account go [here ](https://www.tableau.com/products/cloud-bi?openExternal=true#online-reg-form)
+
+#Reports Workbook to use in Tableau Desktop
+This is the workbook to use in Tableau Desktop to publish to Tableau Online. Click [here](https://drive.google.com/file/d/0B_jiJTZkblOaYzNVRlhnN1ZseXc/view?usp=sharing) to download the reports.
