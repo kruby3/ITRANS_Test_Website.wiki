@@ -1,6 +1,6 @@
 Welcome to the ITRANS_Test_Website wiki!
 # About the Report Tools Web Application
-This web application allows clients to filter headways and bunching based on different time parameters (minutes, days, weeks, etc). Further reports allows client to view headways and bunching based on station and driver. 
+This web application allows clients to filter headways and bunching based on different time parameters (minutes, days, weeks, etc). Further reports allow the client to view headways and bunching based on station and driver. 
 
 # How to access the Reporting Tools Website 
 The website can be viewed [here](https://kruby3.github.io/ITRANS_Test_Website/)
