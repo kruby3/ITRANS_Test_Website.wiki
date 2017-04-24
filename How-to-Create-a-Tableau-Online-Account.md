@@ -1,0 +1,1 @@
+Go here https://www.tableau.com/products/cloud-bi?openExternal=true#online-reg-form
