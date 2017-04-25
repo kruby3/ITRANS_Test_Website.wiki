@@ -1,4 +1,4 @@
-# About the Report Tools Web Application
+# About the Reporting Tools Web Application
 This web application allows clients to filter headways and bunching based upon different time parameters (minutes, days, weeks, etc). Further reports allow the client to view headways and bunching based on station and driver. The web app itself is used to facilitate a better user experience for the client as compared to viewing reports on the Tableau Online client.
 
 ##  How to access the Reporting Tools Website 
